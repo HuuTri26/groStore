@@ -42,7 +42,7 @@ const App = () => {
             <Route path="checkout" element={<Checkout />} />
             <Route path="orders" element={<MyOrders />} />
             <Route path="orders/:id" element={<OrderTracking />} />
-            <Route path="adresses" element={<Addresses />} />
+            <Route path="addresses" element={<Addresses />} />
           </Route>
         </Route>
       </Routes>
